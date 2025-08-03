@@ -1,0 +1,87 @@
+:root {
+  --color-background: #f5f5f5; 
+  --color-card-background: #ffffff; /* Added a white background for the card */
+  --color-heading: #8b4513; 
+  --color-button: #51a151; 
+  --color-border: #cccccc;
+  --color-shadow: rgba(0, 0, 0, 0.1);
+  --font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-background);
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-family);
+  font-size: 0.8rem; 
+  font-weight: bolder;
+  min-height: 40vh;
+}
+
+.articleOfdiv {
+  display: flex;
+  flex-direction: column;
+  width: 90%; 
+  max-width: 400px;
+  background-color: var(--color-card-background);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px var(--color-shadow);
+  transition: 5 ease;
+  
+}
+.articleOfdiv:hover{
+  box-shadow: 1px 1px 10px;
+  color: rgba(128, 128, 128, 0.342);
+}
+
+.articleOfdiv > h2 {
+  color: var(--color-heading);
+  margin-bottom: 1.5rem;
+}
+
+.articleOfdiv > input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  border: 2px solid #51a151;
+  border-radius: 8px;
+  box-sizing: border-box; 
+  outline: none;
+  transition:traslate(0.5rem) ;
+}
+.articleOfdiv > input:hover{
+    color: gray;
+}
+
+.articleOfdiv > input:focus {
+  border-color: gray; 
+}
+
+.articleOfdiv > button {
+  padding: 12px 24px;
+  width: auto; 
+  margin-top: 1rem;
+  background-color: var(--color-button);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 5 ease-in-out;
+}
+
+.articleOfdiv > button:hover {
+  scale: 1;
+  box-shadow: 1px 2px 1px;
+  color: #6dd36d;
+}
